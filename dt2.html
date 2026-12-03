@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Garden Restaurant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf2;
+}
+
+header {
+    background: #27140d;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffbd59;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    width: 45px;
+    height: 45px;
+    background: #e87524;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+nav a:hover {
+    color: #ffbd59;
+}
+
+.home {
+    height: 480px;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.home h1 {
+    color: #ffbd59;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #e87524;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #a94719;
+}
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.title {
+    font-size: 32px;
+    color: #a94719;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #555;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.food-card {
+    width: 240px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    color: #a94719;
+    margin: 15px;
+}
+
+.food-card p {
+    color: #555;
+    padding: 0 10px;
+}
+
+.price {
+    color: #e87524;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px;
+}
+
+.order {
+    background: #e87524;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+    cursor: pointer;
+}
+
+.order:hover {
+    background: #a94719;
+}
+
+.orders {
+    background: #fff0dc;
+}
+
+.order-box {
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.order-box p {
+    margin: 15px;
+    color: #555;
+}
+
+.review-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.review {
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0002;
+    line-height: 1.7;
+}
+
+.stars {
+    color: #e89a17;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.contact {
+    background: #27140d;
+    color: white;
+}
+
+.contact .title {
+    color: #ffbd59;
+}
+
+.contact p {
+    margin: 15px;
+}
+
+footer {
+    background: #160d09;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .home h1 {
+        font-size: 34px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <div class="logo-icon">🍽️</div>
+        Spice Garden
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#orders">Online Orders</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<section class="home" id="home">
+
+    <div>
+        <h1>Welcome to Spice Garden</h1>
+        <p>Fresh Food | Great Taste | Happy Moments</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2 class="title">About Our Restaurant</h2>
+
+    <p>
+        Welcome to Spice Garden! We serve delicious
+        Indian food prepared with fresh ingredients
+        and traditional spices. Enjoy tasty meals
+        with your family and friends in a friendly
+        atmosphere.
+    </p>
+
+</section>
+
+<section id="menu">
+
+    <h2 class="title">Our Food Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1563379091339-03246963d96c">
+            <h3>Chicken Biryani</h3>
+            <p>Traditional spicy chicken biryani.</p>
+            <div class="price">₹180</div>
+            <a href="#orders" class="btn">Order Now</a>
+            <br><br>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398">
+            <h3>Paneer Curry</h3>
+            <p>Rich and creamy paneer curry.</p>
+            <div class="price">₹150</div>
+            <a href="#orders" class="btn">Order Now</a>
+            <br><br>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+            <h3>Samosa</h3>
+            <p>Crispy and delicious Indian snack.</p>
+            <div class="price">₹40</div>
+            <a href="#orders" class="btn">Order Now</a>
+            <br><br>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307">
+            <h3>Chocolate Dessert</h3>
+            <p>Sweet and tasty chocolate dessert.</p>
+            <div class="price">₹100</div>
+            <a href="#orders" class="btn">Order Now</a>
+            <br><br>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="orders" id="orders">
+
+    <h2 class="title">Online Orders</h2>
+
+    <div class="order-box">
+
+        <h2>Order Your Favourite Food!</h2>
+
+        <p>
+            Enjoy your favourite dishes from
+            Spice Garden. Fresh food delivered
+            to your doorstep.
+        </p>
+
+        <p>📞 Call us: +91 98765 43210</p>
+
+        <a href="tel:+919876543210" class="btn">
+            Order By Phone
+        </a>
+
+    </div>
+
+</section>
+
+<section id="reviews">
+
+    <h2 class="title">Customer Reviews</h2>
+
+    <div class="review-container">
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"Amazing biryani and wonderful service!"</p>
+            <h3>- Rahul</h3>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"Very tasty food and beautiful atmosphere."</p>
+            <h3>- Priya</h3>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★☆</div>
+            <p>"Good quality food at reasonable prices."</p>
+            <h3>- Arjun</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="title">Contact Us</h2>
+
+    <p>📍 Location: Vijayawada, India</p>
+    <p>📞 Phone: +91 98765 43210</p>
+    <p>✉ Email: shanmuki395@gmail.com</p>
+    <p>Opening Hours: 10 AM - 10 PM</p>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Spice Garden Restaurant</p>
+    <p>Fresh Food, Happy Life!</p>
+
+</footer>
+
+</body>
+</html>
