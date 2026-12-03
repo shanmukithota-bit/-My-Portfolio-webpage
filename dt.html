@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio webpage</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0b1020;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background-color: #11182c;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 50px 8%;
+        }
+
+        .home-content {
+            max-width: 550px;
+        }
+
+        .home h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .home h1 span {
+            color: #a78bfa;
+        }
+
+        .home h3 {
+            color: #c4b5fd;
+            font-size: 23px;
+        }
+
+        .home p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin: 20px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #8b5cf6;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #6d28d9;
+        }
+
+        .profile {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 5px solid #a78bfa;
+            background: linear-gradient(135deg, #312e81, #7c3aed);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 85px;
+        }
+
+        section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .section-title span {
+            color: #a78bfa;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.9;
+            color: #cbd5e1;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background: #151e35;
+            padding: 30px;
+            width: 230px;
+            border-radius: 15px;
+            border: 1px solid #374151;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #a78bfa;
+        }
+
+        .card h3 {
+            color: #c4b5fd;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        .contact p {
+            margin: 15px;
+            color: #cbd5e1;
+        }
+
+        .contact a {
+            color: #c4b5fd;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #11182c;
+            text-align: center;
+            padding: 20px;
+            color: #cbd5e1;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 35px;
+            }
+
+            .home h1 {
+                font-size: 35px;
+            }
+
+            .profile {
+                width: 190px;
+                height: 190px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MyPortfolio.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+
+        <div class="home-content">
+            <h3>Hello, Welcome to My Portfolio!</h3>
+
+            <h1>I'm <span>shanmuki</span></h1>
+
+            <h3>B.Tech Student | CSE-DS</h3>
+
+            <p>
+                I am a passionate student who loves learning
+                new technologies and exploring the world of
+                web development. I enjoy creating creative
+                and useful projects.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
+        </div>
+
+        <div class="profile">
+            👩‍💻
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <p>
+            Hello! I am a B.Tech student in Computer Science
+            and Data Science. I am interested in technology,
+            creativity and web development. My goal is to
+            improve my knowledge, learn new skills and build
+            innovative projects for the future.
+        </p>
+
+    </section>
+
+    <section id="skills">
+
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Creating the structure of web pages.</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Designing beautiful and responsive websites.</p>
+            </div>
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Learning programming and problem solving.</p>
+            </div>
+
+            <div class="card">
+                <h3>Communication</h3>
+                <p>Sharing ideas and working with others.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="projects">
+
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Student Grade Calculator</h3>
+                <p>A simple project to calculate student grades.</p>
+            </div>
+
+            <div class="card">
+                <h3>Digital Library</h3>
+                <p>A webpage for displaying books and library information.</p>
+            </div>
+
+            <div class="card">
+                <h3>Family Tree</h3>
+                <p>A creative webpage showing seven generations.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p>Email: <a href="shanmuki395@gmail.com">
+            shanmuki395@gmail.com</a></p>
+
+        <p>Location: India</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 My Portfolio | Designed with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
